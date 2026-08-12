@@ -1,3 +1,5 @@
+
+
 # GSocks5
 
 ![Go](https://github.com/z0rr0/gsocks5/workflows/Go/badge.svg)
@@ -21,13 +23,13 @@ Usage of ./gsocks5:
         debug mode
   -dns string
         custom DNS server
-  -dt duration
+  -td duration
         dns connection timeout (default 5s)
   -host string
         server host
   -port value
         TCP port number to listen on in range [1, 65535] (default 1080)
-  -t duration
+  -tc duration
         connection timeout (default 3m0s)
   -version
         show version
